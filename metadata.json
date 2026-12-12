@@ -1,0 +1,6 @@
+{
+  "name": "GuruShield × Ditto — Strategic Business Prototype",
+  "description": "An interactive, consulting-grade strategic business prototype presenting the GuruShield school-ecosystem distribution model, FinEdTech discovery, nano-influencer network effects, existing-customer protection intelligence, unit economics, Monte Carlo risk analysis, and UDISE+ market validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
